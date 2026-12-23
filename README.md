@@ -42,5 +42,14 @@ I created interactive dashboards to analyse payment details, sales performance a
 ## Project File
 
 [Download Power BI Dashboard](./Accounts%20Receivable%20and%20Sales%20Analysis%20Dashboard.pbix)
+## Dashboard Screenshots
 
+### Payment Dashboard
+[Payment Dashboard](Payment_Dashboard.png)
+
+### Sales Dashboard
+[Sales Dashboard](Sales_Dashboard.png)
+
+### Customer Details
+[Customer Details](Customer_Details.png)
 
